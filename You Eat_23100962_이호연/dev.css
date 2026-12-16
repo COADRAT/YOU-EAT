@@ -1,0 +1,41 @@
+#lab {
+  flex:0 1 330px; min-width:0; border:1px solid #34345b;
+  border-radius:16px; padding:17px; background:#101024;
+  font:14px/1.45 system-ui,sans-serif; color:#ededff;
+  box-shadow:0 16px 48px #0004;
+}
+#lab header, #lab label, #lab div {
+  display:flex; align-items:center; justify-content:space-between; gap:8px;
+}
+#lab header {font-size:18px}
+#lab a {color:#b5b5db;font-size:12px;text-decoration:none}
+#lab output {
+  display:block;background:#060615;color:#72e9ec;
+  padding:9px;border-radius:8px;margin:12px 0;font:12px monospace;
+}
+#lab fieldset {border:0;border-top:1px solid #343452;margin:12px 0;padding:0;min-width:0}
+#lab legend {color:var(--accent);font-weight:700;padding:0 9px 0 0}
+#lab label,#lab div,#lab small {margin-top:7px}
+#lab input,#lab select,#lab button {
+  font:inherit;color:inherit;background:#191935;border:1px solid #424268;
+  padding:5px 8px; border-radius:7px;color-scheme:dark;
+}
+#lab select {width:154px}
+#lab input[type=number] {text-align:right;width:90px}
+#lab input[type=checkbox] {
+  appearance:none; width:36px;height:20px;border-radius:16px;padding:2px;
+  background:#414162;cursor:pointer;margin:2px 0;
+}
+#lab input[type=checkbox]::before {
+  display:block;content:'';width:14px;height:14px;background:white;border-radius:100%;
+}
+#lab input:checked {background:#5050e9}
+#lab input:checked::before {transform:translateX(16px)}
+#lab button {cursor:pointer;flex:1;background:#292953}
+#lab button:hover {background:#414185}
+#lab small {display:block;color:#aaaacb;font-size:12px}
+#lab #reset {width:100%;color:var(--accent)}
+
+#labToggle { position:fixed; top:8px; right:10px; z-index:4; color:var(--accent); background:#111127; }
+#lab { position:fixed; top:46px; right:10px; width:min(330px,95vw); max-height:calc(100dvh - 56px); overflow:auto; z-index:3; }
+.lab-folded #lab { display:none; }
