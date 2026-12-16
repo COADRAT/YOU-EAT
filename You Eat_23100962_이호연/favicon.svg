@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>YOU EAT — Glitch upgrade</title>
+  <rect width="64" height="64" rx="10" fill="#090511"/>
+  <g transform="translate(32 32) scale(2)" shape-rendering="crispEdges">
+    <defs>
+      <path id="gem" d="M-1-9H1V-7H3V-5H5V-3H7V-1H9V1H7V3H5V5H3V7H1V9H-1V7H-3V5H-5V3H-7V1H-9V-1H-7V-3H-5V-5H-3V-7H-1Z"/>
+    </defs>
+    <use href="#gem" x="-3" fill="#ff00bf"/>
+    <use href="#gem" x="3" fill="#00fff2"/>
+    <use href="#gem" fill="#cfff00"/>
+    <path fill="#180329" d="M-5-1H-1V-5H1V-1H5V1H1V5H-1V1H-5Z"/>
+    <path fill="#ff19e4" d="M-12 4H-5V5H-12Z"/>
+    <path fill="#00fff2" d="M4-6H13V-5H4Z"/>
+  </g>
+</svg>

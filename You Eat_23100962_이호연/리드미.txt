@@ -1,0 +1,2 @@
+index.html로 실행하고
+dev.html은 개발자 모드 입니다.
